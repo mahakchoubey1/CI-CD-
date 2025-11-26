@@ -1,0 +1,6 @@
+pytest == 8.4.2
+streamlit
+streamlit-option-menu
+openpyxl
+scikit-learn
+xgboost
