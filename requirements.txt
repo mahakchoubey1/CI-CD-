@@ -4,3 +4,10 @@ streamlit-option-menu
 openpyxl
 scikit-learn
 xgboost
+pandas
+numpy
+scikit-learn
+joblib
+transformers   # optional but recommended for best results
+torch          # required by many transformers models (install if using transformer)
+
