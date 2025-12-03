@@ -108,7 +108,7 @@ if model_choice.startswith("Pretrained"):
 # ----------------------
 st.title("🌟 Universal Sentiment Analyzer")
 st.markdown("""
-Upload a CSV or paste text, then select a model.  
+paste text, then select a model.  
 - If you upload labeled data (with a `label` column), you can train a TF-IDF + Logistic Regression classifier.
 - Otherwise use the pretrained transformer for immediate inference.
 """)
